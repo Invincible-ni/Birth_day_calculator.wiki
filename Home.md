@@ -5,3 +5,10 @@ _**This is NishanthAdki**_
 **I've written the snippet in python according to and following the short-cut method provided by the well known personality**<br/>
 
 ###  _Mrs.Shakuntala Devi(popularly known as Human-computer)_
+
+</br>
+
+_Here is the screenshot of the output of the code I've written_
+
+**It said that I was born on SATURDAY**
+
