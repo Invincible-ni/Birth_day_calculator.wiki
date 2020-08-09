@@ -22,4 +22,4 @@ _Then I checked in GOOGLE_
 
 ![image](https://github.com/Invincible-ni/Birth_day_calculator/blob/master/IMG_20200809_154424.jpg)
 
-**It worked**
+**It worked.**
