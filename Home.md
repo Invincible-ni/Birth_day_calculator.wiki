@@ -1,7 +1,7 @@
-Welcome to the **Birth_day_calculator** wiki!
+# Welcome to the **Birth_day_calculator** wiki!
 
 _**This is NishanthAdki**_
 
 **I've written the snippet in python according to and following the short-cut method provided by the well known personality**<br/>
 
-#Mrs.Shakuntala Devi(popularly known as Human-computer)
+###  Mrs.Shakuntala Devi(popularly known as Human-computer)
